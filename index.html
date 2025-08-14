@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Avanzado</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="main-container">
+        <header class="header">
+            Control
+            <div class="toolbar">
+                <button id="camera-toggle" class="toolbar-button" title="Cambiar Cámara">
+                    <i class="fas fa-camera-rotate"></i>
+                </button>
+                <button id="settings-button" class="toolbar-button" title="Configuración">
+                    <i class="fas fa-cog"></i>
+                </button>
+                <button id="info-button" class="toolbar-button" title="Información">
+                    <i class="fas fa-info-circle"></i>
+                </button>
+                <button id="power-button" class="toolbar-button power" title="Encender/Apagar">
+                    <i class="fas fa-power-off"></i>
+                </button>
+            </div>
+        </header>
+        <aside class="sidebar">
+            <div id="status-display" class="status-display">
+                </div>
+            <div class="light-control-panel">
+                <h2>Luces</h2>
+                <button id="headlights-button" class="light-button">
+                    <i class="fas fa-lightbulb"></i> Delanteras
+                </button>
+                <button id="taillights-button" class="light-button">
+                    <i class="fas fa-lightbulb"></i> Traseras
+                </button>
+                <button id="emergency-button" class="light-button emergency">
+                    <i class="fas fa-triangle-exclamation"></i> Emergencia
+                </button>
+            </div>
+        </aside>
+        <main class="content">
+            <div class="camera-container">
+                <video id="camera-stream" autoplay playsinline></video>
+                <div class="camera-placeholder">Video de la cámara del auto</div>
+            </div>
+            <div class="d-pad">
+                <button class="d-pad-button up" data-direction="up">
+                    <span class="triangle"></span>
+                </button>
+                <button class="d-pad-button left" data-direction="left">
+                    <span class="triangle"></span>
+                </button>
+                <button class="d-pad-button right" data-direction="right">
+                    <span class="triangle"></span>
+                </button>
+                <button class="d-pad-button down" data-direction="down">
+                    <span class="triangle"></span>
+                </button>
+            </div>
+        </main>
+    </div>
+    
+    <div id="settings-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2>Configuración</h2>
+        <div class="setting-item">
+          <label for="camera-select">Cámara:</label>
+          <select id="camera-select"></select>
+        </div>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
